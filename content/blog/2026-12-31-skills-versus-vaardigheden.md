@@ -36,11 +36,11 @@ Die guard rails zijn weg. Je wordt niet tegengesproken, beperkt of gelimiteerd. 
 
 Maar het is wel heel makkelijk. Je hoeft er niet meer over na te denken. Bouw een spelletje voor je kind. Hou je administratie bij op de manier die bij jou past. Laat je chatbot je calorieën tellen. Er zijn voorbeelden te over. Het is waar dat mensen meer kunnen dan ooit, dat er dankzij slimme AI-skills een wereld voor ze open gaat. 
 
-Tegelijkertijd zie je dat de mensen die zulke vaardigheden zelf al hadden, gaandeweg veranderd zijn tijdens het aanleren van die vaardigheden. Laat ik mijzelf als voorbeeld nemen. Ik tel mijn eigen calorieën. Dat kan een chatbot ook, zeker. Maar de confrontatie met jezelf als je van de achterkant van een bierflesje overschrijft hoeveel je bent aangekomen, dat is iets dat geen chatbot je kan brengen. 
+Tegelijkertijd zie je dat de mensen die zulke vaardigheden zelf al hadden, gaandeweg veranderd zijn tijdens het aanleren van die vaardigheden. Laat ik mijzelf als voorbeeld nemen. Ik tel mijn eigen calorieën. Dat kan een chatbot ook, zeker. Maar de confrontatie met jezelf als je van de achterkant van een bierflesje overschrijft hoeveel je bent aangekomen, dat is iets dat geen chatbot je kan brengen. Als je echt resultaat wil boeken moet je ervoor werken. Helemaal zelf.
 
 ## Shortcuts
 
-Zo'n AI-aangedreven *shortcut* naar een specifieke vaardigheid maakt je per definitie ongeschikt om ermee om te gaan. Ik ben er ook van overtuigd dat mensen die hun toevlucht zoeken naar chat om hun leven te organiseren dat nooit gaat lukken. Er zijn geen "guard rails", er is geen push back, je internaliseert niets, want je komt nooit oog in oog te staan met een onmogelijkheid. 
+Zo'n AI-aangedreven *shortcut* naar een specifieke vaardigheid maakt je per definitie ongeschikt om ermee om te gaan. Ik ben er ook van overtuigd dat mensen die hun toevlucht zoeken in een chatbot om hun leven te organiseren dat nooit gaat lukken. Er is geen wrijving, alleen beloning. Je internaliseert niets, want je komt nooit oog in oog te staan met een onmogelijkheid. 
 
 Ik ga dan liever voor het zelf beheersen van de vaardigheid dan voor het uitbesteden ervan. Niet in het minst omdat je je lot in handen legt van Big Tech. Die bepalen of jij die vaardigheid überhaupt mag bezitten. Ze pakken het ook zo weer van je af. Er zit geen garantie op, behalve de belofte van eeuwige groei die de aandeelhouders zo graag zien. Als die groei ten koste moet gaan van jouw uitbestede vaardigheden of jouw privacy, so be it.
 
@@ -48,6 +48,6 @@ Ik ga dan liever voor het zelf beheersen van de vaardigheid dan voor het uitbest
 
 Daar hoort ook de conclusie bij dat als AI kan doen wat jij doet, je jezelf overbodig hebt gemaakt. Dus als je AI jouw werk voor je laat doen, wat zegt dat over jouw plek op deze aarde? Als varkentjes die vrijwillig het slachthuis inlopen. Wat maakt jou uniek, wat voeg jij toe? Prompt-engineering is een doodlopend spoor. Je geeft je kennis en kunde weg en krijgt er niets voor terug. Zelfs Nederland krijgt er niets voor terug. Het verdwijnt naar Amerika terwijl we onze chatbots slimme argumenten over soevereiniteit laten genereren.
 
-Kortom: doe zelf ook weer wat. Zoek de wrijving op, loop tegen problemen aan, geef toe aan frustratie en ongemak. Laat je hersens kraken op het schrijven van een moeilijke mail en ontdek wat je eigen mening is. Bouw zelf een presentatie en ontdek wat je eigenlijk wil vertellen iets heel anders is. Tel je eigen calorieën en knijp je ogen dicht van frustratie bij ieder chocolaatje. En vraag je chatbot niet om een trainingsschema, maar maak je de sportschool eigen en geniet van de spierpijn.
+Kortom: doe zelf ook weer wat. Zoek de wrijving op, loop tegen problemen aan, geef toe aan frustratie en ongemak. Laat je hersens kraken op het schrijven van een moeilijke mail en ontdek wat je eigen mening is. Bouw zelf een presentatie en ontdek dat wat je eigenlijk wil vertellen iets heel anders is. Tel je eigen calorieën en knijp je ogen dicht van frustratie bij ieder chocolaatje. En vraag je chatbot niet om een trainingsschema, maar maak je de sportschool eigen en geniet van de spierpijn.
 
 Gebruik AI vooral om je leven makkelijker te maken, laat mij je niet tegenhouden. Maar besteedt datzelfde leven niet uit aan een chatbot.
