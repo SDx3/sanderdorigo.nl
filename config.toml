@@ -1,5 +1,5 @@
 baseURL = 'https://www.sanderdorigo.nl/'
-languageCode = 'nl-nl'
+locale = 'nl-nl'
 defaultContentLanguage = 'nl'
 title = 'Sander Dorigo'
 theme = "researcher"
