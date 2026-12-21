@@ -5,9 +5,9 @@ author: Sander Dorigo
 date: 2026-12-21
 source: Blog
 2026: "12"
-credit: https://unsplash.com/photos/black-and-white-robot-toy-on-red-wooden-table-zwd435-ewb4
-postImage: images/blog/bankje.jpg
-bannerImage: images/blog/bankje-banner.jpg
+credit: https://unsplash.com/photos/red-apple-fruit-on-four-pyle-books-OyCl7Y4y0Bk
+postImage: images/blog/boeken.jpg
+bannerImage: images/blog/boeken-banner.jpg
 categories:
 - "self"
 - "AI"
