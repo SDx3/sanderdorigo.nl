@@ -14,7 +14,7 @@ categories:
 
 ---
 
-Ik solliciteerde ooit bij een bedrijf dat "Business Intelligence" bij zijn klanten introduceerde. Wat maakte dit bedrijf zo uniek? Er was maar één workflow beschikbaar. Er was maar één manier van werken die de dashboards tot leven zou wekken. Het argument was simpel: je kan een bedrijf op deze manier draaien, of failliet gaan. Een boude stelling, maar het werkte wel.
+Ooit solliciteerde ik bij een bedrijf dat "Business Intelligence" bij zijn klanten introduceerde. Wat maakte dit bedrijf zo uniek? Er was maar één workflow beschikbaar. Er was maar één manier van werken die de dashboards tot leven zou wekken. Het argument was simpel: je kan een bedrijf op deze manier draaien, of failliet gaan. Een boude stelling, maar het werkte wel.
 
 <!--more-->
 
