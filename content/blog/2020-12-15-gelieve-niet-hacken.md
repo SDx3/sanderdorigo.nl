@@ -9,6 +9,7 @@ categories:
 - "self"
 credit: https://twitter.com/xwolf/status/1193799290646409217?lang=de
 postImage: images/blog/coffee.jpg
+bannerImage: images/blog/coffee.jpg
 ---
 
 Het is stil, op het gebied van digitale weerbaarheid. Althans, dat vertelde ik een collega van de week. Stilte voor de storm ben ik bang. Er gebeurt genoeg in het nieuws hoor. Maar als FireEye gehackt wordt en het toegeeft weet je dat het ernstig is. Voor elke Goliath die omvalt, hoeveel Davids zijn er wel niet?

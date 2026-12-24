@@ -9,6 +9,7 @@ categories:
 - "self"
 credit: https://unsplash.com/photos/QBpZGqEMsKg
 postImage: images/blog/helpdesk.jpg
+bannerImage: images/blog/helpdesk-banner.jpg
 ---
 Waarom ik "ze" ga verlaten. "We" zouden dit namelijk heel jammer vinden.
 

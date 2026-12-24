@@ -9,6 +9,7 @@ categories:
 - "self"
 - "Internet"
 postImage: images/blog/train.jpg
+bannerImage: images/blog/train.jpg
 credit: https://www.ns.nl
 ---
 

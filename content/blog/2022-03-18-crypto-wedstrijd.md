@@ -10,6 +10,7 @@ categories:
 - Cryptografie
 credit: https://www.esa.int/ESA_Multimedia/Images/2020/11/Interior_of_IBM_s_quantum_computer
 postImage: images/blog/quantum-small.jpg
+bannerImage: images/blog/quantum-small.jpg
 ---
 
 De quantumcomputer komt er aan! Online kan je van alles lezen over deze spannende nieuwe ontwikkeling. Voor mij is vooral de cryptografie interessant: een quantumcomputer is akelig goed in wiskunde, en dat is een risico voor veel van de cryptografie die we tegenwoordig gebruiken.

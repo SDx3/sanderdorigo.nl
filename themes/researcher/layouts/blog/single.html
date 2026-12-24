@@ -20,11 +20,17 @@
             </div>
         </div>
 
-        {{ if .Params.postImage }}
+        {{ if and .Params.postImage (not .Params.bannerImage) }}
         <div class="row mb-3">
             <div class="col">
-                <img itemprop="image" class="rounded" style="width:100%; object-fit: none;  max-height:200px;" src="/{{ .Params.postImage }}"
-                     alt="Post header image">
+                <img itemprop="image" class="rounded"  src="/{{ .Params.postImage }}" alt="Decoratieve foto bij blog '{{ .Title }}'.">
+            </div>
+        </div>
+        {{ end }}
+        {{ if .Params.bannerImage }}
+        <div class="row mb-3">
+            <div class="col">
+                <img itemprop="image" class="rounded"  src="/{{ .Params.bannerImage }}" alt="Decoratieve foto bij blog '{{ .Title }}'.">
             </div>
         </div>
         {{ end }}

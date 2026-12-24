@@ -9,7 +9,6 @@ $red: {{ .Param "style.colorRed" | default "#dc3545" }};
 
 figcaption {font-style:oblique;color:#aaa;text-align: center;}
 
-
 // Font
 $font-family: {{ .Param "style.fontFamily" | default "Inconsolata" }};
 

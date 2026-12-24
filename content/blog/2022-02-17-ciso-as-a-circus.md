@@ -7,6 +7,7 @@ source: Blog
 2022: "02"
 credit: https://unsplash.com/photos/9bNmhMKQM1Q
 postImage: images/blog/circus.jpg
+bannerImage: images/blog/circus.jpg
 ---
 
 Geboren uit een spraakverwarring tijdens een Teams meeting (want het was coronatijd), moest ik van de week weer denken aan een *service* die elke security professional misschien welk herkent: "CISO-as-a-Circus".

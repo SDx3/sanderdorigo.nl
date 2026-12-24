@@ -10,6 +10,7 @@ categories:
 - Social media
 credit: https://pixabay.com/photos/sheeps-lambs-flock-animals-graze-3437467/
 postImage: images/blog/sheep.jpg
+bannerImage: images/blog/sheep.jpg
 ---
 
 Als je maar lang genoeg een website hebt, verander je vanzelf in een socialemediaplatform.

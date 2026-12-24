@@ -11,7 +11,7 @@ categories:
 - Nieuws
 credit: https://www.government.nl/government/members-of-cabinet/hugo-de-jonge
 postImage: images/blog/hugo.jpg
-bannerImage: images/blog/hugo_banner.jpg
+bannerImage: images/blog/hugo-banner.jpg
 ---
 
 De kranten stonden er bol van. Hugo de Jonge had geheime werkdossiers uiterst illegaal op zijn iPad geopend. Hoe durfde hij? Had hij als minister geen voorbeeldfunctie? Wist hij niet beter? Maakt niet uit: IT faalde hier hard, en dat kan je niet afschuiven op ome Hugo.

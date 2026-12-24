@@ -10,6 +10,7 @@ categories:
 - "Internet"
 - "Klaagzang"
 postImage: images/blog/engagement.jpg
+bannerImage: images/blog/engagement-banner.jpg
 ---
 
 Social media is toxic. Dat hoef ik niemand uit te leggen. Films zoals "[The Social Dilemma](https://www.netflix.com/nl/title/81254224)" en organisaties zoals het [Center for Humane Technology](https://www.humanetech.com/) laten feilloos zien wat er mis is met social media.

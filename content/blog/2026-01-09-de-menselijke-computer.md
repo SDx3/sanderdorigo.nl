@@ -10,6 +10,7 @@ categories:
 - Social media
 - AI
 postImage: images/blog/robot.jpg
+bannerImage: images/blog/robot-banner.jpg
 credit: https://unsplash.com/photos/FTfjMijq-Ws
 ---
 
